@@ -21,4 +21,8 @@ All learning materials can be found in the `resources/` directory. Each topic ha
 
 Feel free to ask questions, collaborate with others, or bring your own project ideas and workshops.
 
+## Workshops 
+
+All learning materials can be found in the `workshops/` directory. Each topic has its own file. Contains relavant information and resources for the workshop. 
+
 **Enjoy hacking!!**
